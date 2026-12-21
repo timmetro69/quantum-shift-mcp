@@ -1,0 +1,21 @@
+{
+  "name": "quantum-shift-mcp",
+  "version": "1.4.0",
+  "description": "Free, read-only post-quantum cryptography deadlines, vendor readiness, glossary, and weekly briefings from Quantum Shift.",
+  "author": {
+    "name": "JGLZ Ventures LLC",
+    "url": "https://www.readquantumshift.com/"
+  },
+  "homepage": "https://www.readquantumshift.com/for-agents/",
+  "repository": "https://github.com/timmetro69/quantum-shift-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "post-quantum",
+    "pqc",
+    "cryptography",
+    "nist",
+    "security",
+    "quantum-shift"
+  ]
+}
