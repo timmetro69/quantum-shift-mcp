@@ -1,7 +1,7 @@
 {
   "name": "quantum-shift-mcp",
-  "version": "1.4.0",
-  "description": "Free, read-only post-quantum cryptography deadlines, vendor readiness, glossary, and weekly briefings from Quantum Shift.",
+  "version": "1.5.0",
+  "description": "Free, read-only post-quantum cryptography deadlines, vendor readiness, explainers, checklist, glossary, and weekly briefings from Quantum Shift. 6 tools.",
   "author": {
     "name": "JGLZ Ventures LLC",
     "url": "https://www.readquantumshift.com/"
