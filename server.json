@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.readquantumshift/quantum-shift-mcp",
   "title": "Quantum Shift Post-Quantum Reference",
-  "description": "Verified post-quantum deadlines, vendor readiness, glossary, and Quantum Shift weekly briefing.",
+  "description": "Verified PQC deadlines, vendor readiness, explainers, checklist, glossary, and weekly briefings.",
   "websiteUrl": "https://www.readquantumshift.com/for-agents/",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "repository": {
     "url": "https://github.com/timmetro69/quantum-shift-mcp",
     "source": "github"
